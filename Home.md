@@ -1,7 +1,7 @@
 Welcome to the shiori wiki!
 
 #TODO
-##TODO toggle on/off bookmarks / history
+##DONE toggle on/off bookmarks / history
 ##TODO render text
 ##TODO draw graph
 ##TODO draw wiki reading graph
