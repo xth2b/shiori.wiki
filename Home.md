@@ -1,11 +1,11 @@
 Welcome to the shiori wiki!
 
 #TODO
-##DONE toggle on/off bookmarks / history
-##TODO render text
-##TODO draw graph
-##TODO draw wiki reading graph
+* DONE toggle on/off bookmarks / history
+* TODO render text
+* TODO draw graph
+* TODO draw wiki reading graph
 
-##TODO Synset Map (x: time, y: synset dependency)
-##TODO choose SynsetMark on canvas
-##TODO modify historyTime of SynsetMark
+* TODO Synset Map (x: time, y: synset dependency)
+* TODO choose SynsetMark on canvas
+* TODO modify historyTime of SynsetMark
