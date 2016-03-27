@@ -2,7 +2,8 @@ Welcome to the shiori wiki!
 
 #TODO
 * DONE toggle on/off bookmarks / history
-* TRAD render text => div element over canvas
+* TRAD-OFF: render text => div element over canvas
+  TODO: toggle Label
 * TODO grouping point marks, toggle and re-size camera
 
 * FUZZ draw graph
