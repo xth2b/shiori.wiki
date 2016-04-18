@@ -3,11 +3,11 @@ Welcome to the shiori wiki!
 #TODO
 ## loader
 * DONE toggle on/off bookmarks / history
-* TODO grouping point marks, toggle and re-size camera
+* TODO grouping point marks, toggle and re-size camera ( partly, todo: do not re-position label when invisible )
 
 ## UI
 * TRAD-OFF: render text => div element over canvas
-*  TODO: toggle mark -> affect Label
+*  DONE: toggle mark -> affect Label
 * TODO mouse can select SynsetMark on canvas
 
 ## synset
