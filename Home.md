@@ -8,6 +8,8 @@ Welcome to the shiori wiki!
 ## UI
 * TRAD-OFF: render text => div element over canvas
 *  DONE: toggle mark -> affect Label
+* TODO precision
+
 * TODO mouse can select SynsetMark on canvas
 
 ## synset
